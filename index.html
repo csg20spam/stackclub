@@ -3,91 +3,128 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>StackClub — apps, tools and a Play Store checklist</title>
-<meta name="description" content="Everything built under the StackClub name: CardStack, Dues, five browser games, the Play Store Checklist agent skill, and OnRoadCare.">
+<title>StackClub — apps, games and tools</title>
+<meta name="description" content="CardStack, Dues, five browser games, the Play Store Checklist agent skill, and OnRoadCare. Free to use.">
 <meta property="og:title" content="StackClub">
-<meta property="og:description" content="Apps and tools built under one name. Free to use.">
+<meta property="og:description" content="Apps, games and tools, free to use.">
+<meta name="theme-color" content="#0b0c0f">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b0c0f'/%3E%3Cpath d='M18 26h28M18 36h20' stroke='%237aa2ff' stroke-width='6' stroke-linecap='round'/%3E%3C/svg%3E">
 <style>
-  :root{--bg:#0b0c0f;--panel:#12141a;--panel-2:#171a21;--line:#232732;--ink:#e9eaee;--muted:#9aa1ad;--dim:#6e7683;--accent:#7aa2ff;--accent-2:#a8c2ff;--mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;--sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
-  *{box-sizing:border-box}
-  body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);line-height:1.6;-webkit-font-smoothing:antialiased}
-  a{color:var(--accent-2);text-decoration:none}
-  a:hover{text-decoration:underline}
-  .wrap{max-width:900px;margin:0 auto;padding:0 24px}
-  header{padding:30px 0 0}
-  .brand{display:flex;align-items:center;gap:10px;font-weight:600;font-size:15px}
-  .hero{padding:56px 0 40px}
-  .eyebrow{font-family:var(--mono);font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin:0 0 16px}
-  h1{font-size:clamp(34px,5vw,52px);line-height:1.05;letter-spacing:-.03em;margin:0 0 18px;font-weight:680}
-  .lead{color:var(--muted);font-size:18px;max-width:620px;margin:0}
-  .list{display:grid;gap:14px;margin:10px 0 0}
-  .item{display:grid;grid-template-columns:44px 1fr auto;gap:16px;align-items:center;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px 20px}
-  a.item:hover{border-color:#3b4a6b;background:var(--panel-2);text-decoration:none}
-  .item .n{font-family:var(--mono);font-size:13px;color:var(--dim)}
-  .item h2{margin:0;font-size:17px;font-weight:620;letter-spacing:-.01em}
-  .item p{margin:3px 0 0;color:var(--muted);font-size:14.5px}
-  .item .go{font-family:var(--mono);font-size:12.5px;color:var(--accent);white-space:nowrap}
-  .item.soon{opacity:.72}
-  .item.soon .go{color:var(--dim)}
-  .support{margin:44px 0 0;background:linear-gradient(180deg,var(--panel-2),var(--panel));border:1px solid var(--line);border-radius:16px;padding:26px;display:flex;justify-content:space-between;gap:20px;align-items:center;flex-wrap:wrap}
-  .support p{margin:0;color:var(--muted);font-size:14.5px;max-width:480px}
-  .btn{display:inline-block;padding:11px 18px;border-radius:10px;font-size:14.5px;font-weight:600;border:1px solid var(--line);color:var(--ink);background:var(--panel)}
-  .btn.primary{background:var(--accent);border-color:var(--accent);color:#08101f}
-  .btn.primary:hover{background:var(--accent-2);border-color:var(--accent-2);text-decoration:none}
-  footer{padding:36px 0 60px;color:var(--dim);font-size:13.5px}
-  @media(max-width:600px){.item{grid-template-columns:32px 1fr}.item .go{display:none}}
+:root{--bg:#0b0c0f;--panel:#111319;--panel2:#161922;--line:#232733;--ink:#eef0f4;--muted:#a2a9b6;--dim:#727a88;--acc:#7aa2ff;--acc2:#a8c2ff;--mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;--sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);line-height:1.55;-webkit-font-smoothing:antialiased}
+a{color:var(--acc2);text-decoration:none}
+.wrap{max-width:760px;margin:0 auto;padding:0 20px}
+header{padding:26px 0 8px;display:flex;align-items:center;gap:10px;font-weight:650;font-size:15px;letter-spacing:-.01em}
+.hero{padding:26px 0 30px}
+.hero h1{margin:0 0 10px;font-size:clamp(30px,8vw,44px);line-height:1.06;letter-spacing:-.03em;font-weight:700}
+.hero p{margin:0;color:var(--muted);font-size:16.5px;max-width:520px}
+h2.sec{font-family:var(--mono);font-size:11.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--dim);margin:34px 0 12px;font-weight:500}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:16px;margin-bottom:12px}
+.top{display:flex;gap:14px;align-items:center}
+.icon{width:58px;height:58px;border-radius:14px;flex:0 0 58px;object-fit:cover;background:var(--panel2)}
+.mono-tile{width:58px;height:58px;border-radius:14px;flex:0 0 58px;background:var(--panel2);border:1px solid var(--line);display:flex;align-items:center;justify-content:center;font-family:var(--mono);font-size:20px;color:var(--acc)}
+.name{font-size:18px;font-weight:640;letter-spacing:-.015em;margin:0}
+.tag{font-size:13px;color:var(--dim);margin:1px 0 0}
+.card p.desc{margin:12px 0 0;color:var(--muted);font-size:14.5px}
+.links{display:flex;gap:9px;margin-top:14px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:7px;padding:10px 15px;border-radius:11px;font-size:14px;font-weight:600;border:1px solid var(--line);background:var(--panel2);color:var(--ink);-webkit-tap-highlight-color:transparent}
+.btn.primary{background:var(--acc);border-color:var(--acc);color:#08101f}
+.btn:active{transform:scale(.985)}
+.btn span.ar{font-family:var(--mono);font-size:12px;opacity:.75}
+.soon{display:inline-block;padding:10px 15px;border-radius:11px;font-size:13.5px;color:var(--dim);border:1px dashed var(--line)}
+.support{margin:36px 0 0;background:linear-gradient(180deg,var(--panel2),var(--panel));border:1px solid var(--line);border-radius:18px;padding:20px}
+.support p{margin:0 0 14px;color:var(--muted);font-size:14.5px}
+footer{padding:30px 0 54px;color:var(--dim);font-size:13px}
+footer a{color:var(--dim);text-decoration:underline}
+@media(min-width:620px){.card{padding:18px 20px}}
 </style>
 </head>
 <body>
 <div class="wrap">
-  <header><div class="brand">
-    <svg width="20" height="20" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#12141a" stroke="#232732"/><path d="M18 26h28M18 36h20" stroke="#7aa2ff" stroke-width="6" stroke-linecap="round"/></svg>
-    StackClub
-  </div></header>
+<header>
+  <svg width="20" height="20" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#12141a" stroke="#232732"/><path d="M18 26h28M18 36h20" stroke="#7aa2ff" stroke-width="6" stroke-linecap="round"/></svg>
+  StackClub
+</header>
 
-  <div class="hero">
-    <p class="eyebrow">Everything, one page</p>
-    <h1>Apps and tools built<br>under one name.</h1>
-    <p class="lead">Each of these is live, free to use, and made by one developer. No accounts to create here, no newsletter, nothing to sign up for.</p>
+<div class="hero">
+  <h1>Everything, in one place.</h1>
+  <p>Apps, games and tools, built by one developer. Free to use, no accounts to create here, nothing to sign up for.</p>
+</div>
+
+<h2 class="sec">Apps</h2>
+
+<div class="card">
+  <div class="top">
+    <img class="icon" alt="CardStack app icon" src="data:image/png;base64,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">
+    <div><p class="name">CardStack</p><p class="tag">Android · wallet simplified</p></div>
   </div>
-
-  <div class="list">
-    <a class="item" href="https://play.google.com/store/apps/details?id=app.cardstack.stack">
-      <span class="n">01</span>
-      <div><h2>CardStack</h2><p>A wallet-simplified card app for Android. Keep your card details on the phone, copy a number when a form asks, and get reminders before a card expires.</p></div>
-      <span class="go">Google Play →</span>
-    </a>
-    <a class="item" href="https://play.google.com/store/apps/details?id=app.hisaab.ledger">
-      <span class="n">02</span>
-      <div><h2>Dues</h2><p>A one-sided money ledger. Track what people owe you and what you owe them, with repayments and a history, without splitting a single bill.</p></div>
-      <span class="go">Google Play →</span>
-    </a>
-    <a class="item" href="https://files.instinct.com/knfry1sosjud-five-games-one-link">
-      <span class="n">03</span>
-      <div><h2>Five browser games</h2><p>Five small games in one link. Nothing to install, they run in the browser, and they work on a phone.</p></div>
-      <span class="go">Play →</span>
-    </a>
-    <a class="item" href="https://csg20spam.github.io/play-store-checklist/">
-      <span class="n">04</span>
-      <div><h2>Play Store Checklist</h2><p>An agent skill that takes an Android app from a finished build to a Google Play submission that will not bounce. Free and MIT licensed.</p></div>
-      <span class="go">Open →</span>
-    </a>
-    <div class="item soon">
-      <span class="n">05</span>
-      <div><h2>OnRoadCare</h2><p>A garage finder for Indian roads: what is near you, what they fix, and how to reach them. Still in design, so there is nothing to link yet.</p></div>
-      <span class="go">In progress</span>
-    </div>
+  <p class="desc">Keep your card details on the phone, copy a number when a form asks, and get a reminder before a card expires.</p>
+  <div class="links">
+    <a class="btn primary" href="https://play.google.com/store/apps/details?id=app.cardstack.stack">Google Play <span class="ar">→</span></a>
+    <a class="btn" href="https://cardstack-app.static.hf.space">Website <span class="ar">→</span></a>
   </div>
+</div>
 
-  <div class="support">
-    <p>Everything here is free and has no ads. If one of them saved you time, you can buy a coffee. The books are public, so you can see where it goes.</p>
-    <a class="btn primary" href="https://docs.google.com/forms/d/e/1FAIpQLSdPHHrD8nkJtC-MDKsFbrYFtiKDK3nrjE9J5nkrF8OJQ98WmA/viewform">Buy a coffee</a>
+<div class="card">
+  <div class="top">
+    <img class="icon" alt="Dues app icon" src="data:image/png;base64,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">
+    <div><p class="name">Dues</p><p class="tag">Android · personal money ledger</p></div>
   </div>
+  <p class="desc">A one-sided ledger. Track what people owe you and what you owe them, with repayments and a history, without splitting a single bill.</p>
+  <div class="links">
+    <a class="btn primary" href="https://play.google.com/store/apps/details?id=app.hisaab.ledger">Google Play <span class="ar">→</span></a>
+    <a class="btn" href="https://dues-app.netlify.app/">Website <span class="ar">→</span></a>
+  </div>
+</div>
 
-  <footer>
-    StackClub · <a href="https://stackclub-books.netlify.app/">Public books</a> · Not affiliated with Google. Google Play and Android are trademarks of Google LLC.
-  </footer>
+<h2 class="sec">Games</h2>
+
+<div class="card">
+  <div class="top">
+    <div class="mono-tile">5</div>
+    <div><p class="name">Five games, one link</p><p class="tag">Browser · no install</p></div>
+  </div>
+  <p class="desc">Saal Ka Hisab, Broker Survival, Gully Umpire, Aaya Kya? and FLAMES. Nothing to install, no sign-up, no ads.</p>
+  <div class="links">
+    <a class="btn primary" href="https://files.instinct.com/knfry1sosjud-five-games-one-link">Play <span class="ar">→</span></a>
+  </div>
+</div>
+
+<h2 class="sec">Tools</h2>
+
+<div class="card">
+  <div class="top">
+    <div class="mono-tile">✓</div>
+    <div><p class="name">Play Store Checklist</p><p class="tag">Agent skill · MIT</p></div>
+  </div>
+  <p class="desc">The skill to install before you start building an Android app, not after Play rejects it. Every Play requirement, in the order the work has to happen, with a source and a date.</p>
+  <div class="links">
+    <a class="btn primary" href="https://csg20spam.github.io/play-store-checklist/">Website <span class="ar">→</span></a>
+    <a class="btn" href="https://github.com/csg20spam/play-store-checklist">GitHub <span class="ar">→</span></a>
+  </div>
+</div>
+
+<h2 class="sec">In progress</h2>
+
+<div class="card">
+  <div class="top">
+    <div class="mono-tile">O</div>
+    <div><p class="name">OnRoadCare</p><p class="tag">Garage finder · in design</p></div>
+  </div>
+  <p class="desc">A garage finder for Indian roads: what is near you, what they fix, and how to reach them. Still in design, so there is nothing to open yet.</p>
+  <div class="links"><span class="soon">No link yet</span></div>
+</div>
+
+<div class="support">
+  <p>Everything here is free and has no ads. If one of them saved you time, you can buy a coffee. The books are public, so you can see where it goes.</p>
+  <a class="btn primary" href="https://docs.google.com/forms/d/e/1FAIpQLSdPHHrD8nkJtC-MDKsFbrYFtiKDK3nrjE9J5nkrF8OJQ98WmA/viewform">Buy a coffee</a>
+</div>
+
+<footer>
+  StackClub · <a href="https://stackclub-books.netlify.app/">Public books</a> · Not affiliated with Google. Google Play and Android are trademarks of Google LLC.
+</footer>
 </div>
 </body>
 </html>
